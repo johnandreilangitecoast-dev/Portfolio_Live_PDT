@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>John Andrei Langit — BSIT Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <a href="#hero" class="nav-logo">JAL<span class="dot">.</span></a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#certifications">Certs</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact" class="nav-cta">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="#about" class="mob-link">About</a>
+    <a href="#projects" class="mob-link">Projects</a>
+    <a href="#certifications" class="mob-link">Certifications</a>
+    <a href="#skills" class="mob-link">Skills</a>
+    <a href="#contact" class="mob-link">Contact</a>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow"><span class="mono">&gt; OJT Applicant · BS Information Technology</span></p>
+      <h1 class="hero-name">John Andrei<br><span class="name-accent">Langit</span><span class="cursor">_</span></h1>
+      <p class="hero-tagline">Building clean, functional web systems — from idea to deployment.</p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">View My Work</a>
+        <a href="#contact" class="btn btn-ghost">Get In Touch</a>
+      </div>
+      <div class="hero-chips">
+        <span class="chip">PHP / MySQL</span>
+        <span class="chip">JavaScript</span>
+        <span class="chip">HTML / CSS</span>
+        <span class="chip">UI/UX Design</span>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section about-section" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-text">
+          <p class="section-label">About Me</p>
+          <h2 class="section-title">Detail-oriented developer with an eye for design.</h2>
+          <p class="about-body">
+            I'm a third-year BSIT student at <strong>Panpacific University – Tayug Campus</strong>,
+            passionate about building web applications that are both functional and visually clean.
+            My experience spans the full stack — from database design and PHP backend logic to
+            responsive frontend interfaces and UI/UX workflows in Figma.
+          </p>
+          <p class="about-body">
+            I've led and contributed to real-world systems used inside my university, including a
+            web-based clearance management system and a clinic management system. I thrive in
+            collaborative settings and take pride in delivering on time.
+          </p>
+          <div class="about-meta">
+            <div class="meta-item">
+              <span class="meta-num">2+</span>
+              <span class="meta-label">Years of Web Dev</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-num">5+</span>
+              <span class="meta-label">Projects Delivered</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-num">6</span>
+              <span class="meta-label">Certifications</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-aside">
+          <div class="about-card">
+            <p class="card-label">Education</p>
+            <div class="edu-item">
+              <span class="edu-year">2022 – Present</span>
+              <p class="edu-school">Panpacific University</p>
+              <p class="edu-course">BS Information Technology</p>
+            </div>
+            <div class="edu-item">
+              <span class="edu-year">2020 – 2022</span>
+              <p class="edu-school">Natividad National High School</p>
+              <p class="edu-course">Senior High School · <em>Graduated with Honors</em></p>
+            </div>
+          </div>
+          <div class="about-card location-card">
+            <p class="card-label">Location</p>
+            <p class="location-text">📍 Batchelor East, Natividad, Pangasinan</p>
+            <p class="location-text">✉ langitjohnandrei509@gmail.com</p>
+            <p class="location-text">📞 +63 962 386 6889</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section projects-section" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">Work</p>
+        <h2 class="section-title">Projects</h2>
+        <p class="section-sub">A selection of real-world systems and applications I've built.</p>
+      </div>
+      <div class="projects-grid">
+
+        <div class="project-card featured">
+          <div class="project-tag">Capstone · Featured</div>
+          <h3 class="project-name">University Clearance Management System</h3>
+          <p class="project-desc">
+            A full-stack web-based clearance system for Panpacific University with five user roles
+            (Student, Employee, Office Staff, Admin, Super Admin), real-time status tracking,
+            role-based access control, automated email notifications via PHPMailer, and
+            Google OAuth integration.
+          </p>
+          <div class="project-tech">
+            <span>PHP 8.2</span><span>MySQL</span><span>JavaScript</span><span>PHPMailer</span><span>Google OAuth</span>
+          </div>
+          <div class="project-highlights">
+            <span class="highlight">✓ Clearance workflow automation</span>
+            <span class="highlight">✓ Real-time messaging</span>
+            <span class="highlight">✓ Multi-role dashboards</span>
+            <span class="highlight">✓ Hosted on Hostinger</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-tag">Work Experience</div>
+          <h3 class="project-name">Clinic Management System</h3>
+          <p class="project-desc">
+            A web-based clinic management system for Panpacific University's Tayug Campus clinic.
+            Designed and developed the complete system — from requirement gathering to deployment —
+            with a full-stack PHP/MySQL backend and responsive HTML/CSS/JS frontend.
+          </p>
+          <div class="project-tech">
+            <span>PHP</span><span>MySQL</span><span>HTML/CSS</span><span>JavaScript</span>
+          </div>
+          <div class="project-highlights">
+            <span class="highlight">✓ UI/UX from scratch</span>
+            <span class="highlight">✓ Requirement gathering</span>
+            <span class="highlight">✓ Internal deployment</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-tag">Automation</div>
+          <h3 class="project-name">Facebook Weather Posting Bot</h3>
+          <p class="project-desc">
+            An automated weather posting system for Tayug, Pangasinan using n8n workflow automation
+            and the OpenWeather API. Generates dynamic captions mapped to weather condition codes
+            and posts to Facebook on a schedule.
+          </p>
+          <div class="project-tech">
+            <span>n8n</span><span>OpenWeather API</span><span>Remotion</span><span>Facebook Graph API</span>
+          </div>
+          <div class="project-highlights">
+            <span class="highlight">✓ Fully automated</span>
+            <span class="highlight">✓ Dynamic captions</span>
+            <span class="highlight">✓ Scheduled posting</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-tag">Web App</div>
+          <h3 class="project-name">IT Quiz Bee Reviewer</h3>
+          <p class="project-desc">
+            An interactive quiz reviewer app built in React with 140+ questions across 12 categories
+            including Tech Legends, Networking, Programming, and Important Dates. Features
+            category filtering, scoring, and responsive design.
+          </p>
+          <div class="project-tech">
+            <span>React</span><span>JavaScript</span><span>CSS</span>
+          </div>
+          <div class="project-highlights">
+            <span class="highlight">✓ 140+ questions</span>
+            <span class="highlight">✓ 12 categories</span>
+            <span class="highlight">✓ Live scoring</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-tag">Survey & Data</div>
+          <h3 class="project-name">Lingkod Kabuhayan Survey Analysis</h3>
+          <p class="project-desc">
+            Conducted data analysis for a Lingkod Kabuhayan community livelihood program using
+            Likert-scale survey data. Processed and visualized results in Excel to support
+            program evaluation and academic reporting.
+          </p>
+          <div class="project-tech">
+            <span>Microsoft Excel</span><span>Likert Scale</span><span>Data Analysis</span>
+          </div>
+          <div class="project-highlights">
+            <span class="highlight">✓ Community program</span>
+            <span class="highlight">✓ Statistical analysis</span>
+            <span class="highlight">✓ Academic reporting</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-tag">UI Widget</div>
+          <h3 class="project-name">Psychological Assessment Widget</h3>
+          <p class="project-desc">
+            A fully interactive browser-based psychological assessment tool combining MBTI personality
+            profiling with wellness screening. Built as a polished single-file HTML/CSS/JS widget
+            with dynamic result rendering.
+          </p>
+          <div class="project-tech">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+          </div>
+          <div class="project-highlights">
+            <span class="highlight">✓ MBTI + wellness</span>
+            <span class="highlight">✓ Dynamic results</span>
+            <span class="highlight">✓ No frameworks</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section class="section certs-section" id="certifications">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">Credentials</p>
+        <h2 class="section-title">Certifications</h2>
+        <p class="section-sub">Industry and government-recognized training certificates.</p>
+      </div>
+      <div class="certs-grid">
+
+        <div class="cert-card">
+          <div class="cert-icon cisco">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 3H5a2 2 0 0 0-2 2v4m6-6h10a2 2 0 0 1 2 2v4M9 3v18m0 0h10a2 2 0 0 0 2-2V9M9 21H5a2 2 0 0 1-2-2V9m0 0h18"/></svg>
+          </div>
+          <div class="cert-body">
+            <p class="cert-issuer">Cisco</p>
+            <h4 class="cert-name">IT Essentials: PC Hardware and Software</h4>
+          </div>
+        </div>
+
+        <div class="cert-card">
+          <div class="cert-icon cisco">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M1.42 9a16 16 0 0 1 21.16 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><circle cx="12" cy="20" r="1"/></svg>
+          </div>
+          <div class="cert-body">
+            <p class="cert-issuer">Cisco</p>
+            <h4 class="cert-name">Networking Basics</h4>
+          </div>
+        </div>
+
+        <div class="cert-card">
+          <div class="cert-icon tesda">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8m-4-4v4"/></svg>
+          </div>
+          <div class="cert-body">
+            <p class="cert-issuer">TESDA</p>
+            <h4 class="cert-name">Installing and Configuring Computer Systems</h4>
+          </div>
+        </div>
+
+        <div class="cert-card">
+          <div class="cert-icon tesda">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+          </div>
+          <div class="cert-body">
+            <p class="cert-issuer">TESDA</p>
+            <h4 class="cert-name">Introduction to CSS</h4>
+          </div>
+        </div>
+
+        <div class="cert-card">
+          <div class="cert-icon tesda">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M1.42 9a16 16 0 0 1 21.16 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><circle cx="12" cy="20" r="1"/></svg>
+          </div>
+          <div class="cert-body">
+            <p class="cert-issuer">TESDA</p>
+            <h4 class="cert-name">Setting Up Computer Networks</h4>
+          </div>
+        </div>
+
+        <div class="cert-card">
+          <div class="cert-icon tesda">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"/><rect x="2" y="14" width="20" height="8" rx="2" ry="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg>
+          </div>
+          <div class="cert-body">
+            <p class="cert-issuer">TESDA</p>
+            <h4 class="cert-name">Setting Up Computer Servers</h4>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section skills-section" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">Capabilities</p>
+        <h2 class="section-title">Skills</h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skills-col">
+          <h3 class="skills-group-title">Technical</h3>
+          <div class="skill-bar-list">
+            <div class="skill-bar-item">
+              <div class="skill-bar-top"><span>PHP / MySQL</span><span>80%</span></div>
+              <div class="bar"><div class="bar-fill" style="--w:80%"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-top"><span>HTML / CSS</span><span>85%</span></div>
+              <div class="bar"><div class="bar-fill" style="--w:85%"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-top"><span>JavaScript</span><span>75%</span></div>
+              <div class="bar"><div class="bar-fill" style="--w:75%"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-top"><span>Figma / UI Design</span><span>80%</span></div>
+              <div class="bar"><div class="bar-fill" style="--w:80%"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-top"><span>Git / Version Control</span><span>70%</span></div>
+              <div class="bar"><div class="bar-fill" style="--w:70%"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-top"><span>Network Setup</span><span>70%</span></div>
+              <div class="bar"><div class="bar-fill" style="--w:70%"></div></div>
+            </div>
+          </div>
+        </div>
+        <div class="skills-col">
+          <h3 class="skills-group-title">Soft Skills</h3>
+          <div class="soft-skills-grid">
+            <div class="soft-skill">
+              <div class="soft-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+              </div>
+              UI/UX Design
+            </div>
+            <div class="soft-skill">
+              <div class="soft-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+              </div>
+              Task Management
+            </div>
+            <div class="soft-skill">
+              <div class="soft-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+              </div>
+              Problem Solving
+            </div>
+            <div class="soft-skill">
+              <div class="soft-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+              </div>
+              Communication
+            </div>
+            <div class="soft-skill">
+              <div class="soft-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              </div>
+              Leadership
+            </div>
+            <div class="soft-skill">
+              <div class="soft-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              </div>
+              Creative Thinking
+            </div>
+          </div>
+          <h3 class="skills-group-title" style="margin-top:2rem">Languages</h3>
+          <div class="lang-list">
+            <div class="lang-item"><span class="lang-name">Filipino</span><span class="lang-level">Native</span></div>
+            <div class="lang-item"><span class="lang-name">English</span><span class="lang-level">Proficient</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section contact-section" id="contact">
+    <div class="container">
+      <div class="contact-inner">
+        <p class="section-label light">Say Hello</p>
+        <h2 class="contact-title">Looking for an OJT student who can actually ship?</h2>
+        <p class="contact-sub">I'm actively seeking an OJT placement where I can contribute real work, learn from professionals, and grow my skills in a team environment.</p>
+        <div class="contact-links">
+          <a href="mailto:langitjohnandrei509@gmail.com" class="contact-link">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            langitjohnandrei509@gmail.com
+          </a>
+          <a href="https://linkedin.com/in/john-andrei-langit-ecoast-934511416" target="_blank" class="contact-link">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            LinkedIn Profile
+          </a>
+          <a href="tel:+639623866889" class="contact-link">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            +63 962 386 6889
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <p class="footer-text">Designed & built by <strong>John Andrei Langit</strong> · 2026</p>
+      <p class="footer-stack mono">PHP · MySQL · HTML · CSS · JavaScript</p>
+    </div>
+  </footer>
+
+  <script>
+    // Sticky nav
+    const nav = document.getElementById('nav');
+    window.addEventListener('scroll', () => {
+      nav.classList.toggle('scrolled', window.scrollY > 60);
+    });
+
+    // Hamburger
+    const hamburger = document.getElementById('hamburger');
+    const mobileMenu = document.getElementById('mobile-menu');
+    hamburger.addEventListener('click', () => {
+      hamburger.classList.toggle('open');
+      mobileMenu.classList.toggle('open');
+    });
+    document.querySelectorAll('.mob-link').forEach(l => {
+      l.addEventListener('click', () => {
+        hamburger.classList.remove('open');
+        mobileMenu.classList.remove('open');
+      });
+    });
+
+    // Scroll-reveal
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.classList.add('visible');
+          // Animate skill bars
+          e.target.querySelectorAll('.bar-fill').forEach(bar => {
+            bar.style.width = bar.style.getPropertyValue('--w') || bar.style.cssText.match(/--w:\s*([^;]+)/)?.[1] || '0%';
+          });
+        }
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.project-card, .cert-card, .about-card, .soft-skill, .skill-bar-item, .section-header').forEach(el => {
+      observer.observe(el);
+    });
+
+    // Animate skill bars on skills section
+    const skillsObserver = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.querySelectorAll('.bar-fill').forEach((bar) => {
+            const w = getComputedStyle(bar).getPropertyValue('--w').trim();
+            setTimeout(() => { bar.style.width = w; }, 200);
+          });
+        }
+      });
+    }, { threshold: 0.2 });
+    const skillsSection = document.querySelector('.skills-section');
+    if (skillsSection) skillsObserver.observe(skillsSection);
+
+    // Active nav link
+    const sections = document.querySelectorAll('section[id]');
+    const navLinks = document.querySelectorAll('.nav-links a');
+    window.addEventListener('scroll', () => {
+      let current = '';
+      sections.forEach(s => {
+        if (window.scrollY >= s.offsetTop - 100) current = s.id;
+      });
+      navLinks.forEach(a => {
+        a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+      });
+    });
+  </script>
+</body>
+</html>
